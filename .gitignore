@@ -2,6 +2,8 @@ ASKA.exe
 .build-tools/
 build-code/
 .venv/
+.venv-tts/
+/tts-local/
 __pycache__/
 *.py[cod]
 node_modules/

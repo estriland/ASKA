@@ -1,0 +1,9 @@
+# CPython 3.12 x64. The scan/export commands do not need CUDA.
+numpy==1.26.4
+scipy==1.17.1
+soundfile==0.14.0
+soxr==1.1.0
+librosa==0.11.0
+pyloudnorm==0.2.0
+sherpa-onnx==2.0.3
+huggingface-hub==0.36.2
